@@ -1,0 +1,10 @@
+# CydAI config - copy to config.txt (next to app.bin on the SD card) and fill in
+wifi_ssid=YOUR_WIFI_NAME
+wifi_pass=YOUR_WIFI_PASSWORD
+url=https://your-server.example/ai/v1/chat/completions
+key=PASTE_YOUR_KEY_HERE
+model=qwen3:8b
+# optional (seconds); these are the defaults if omitted
+timeout=60
+wifi_timeout=15
+min_interval=6

@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+*.bin
+sdkconfig.cyd
+sdkconfig.old
+examples/*/config.txt
