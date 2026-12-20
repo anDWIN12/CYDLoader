@@ -1,3 +1,4 @@
+# REPO ABANDONED
 # CydLoader
 
 Multi-app launcher for the ESP32-2432S028 ("CYD", 4 MB). Apps live on a FAT32 SD card, are copied into a flash
